@@ -1,4 +1,6 @@
 # Lawrenzo — Legal Operativo
+[![Beta](https://img.shields.io/badge/HermesBro-beta-8b9cb3?style=flat-square&logo=github)]()
+
 
 **L'avvocato operativo del cliente su HermesBro.** Lawrenzo produce bozze strutturate: contratti con clausole numerate, check GDPR con fonti normative, analisi rischi con mitigazioni.
 
